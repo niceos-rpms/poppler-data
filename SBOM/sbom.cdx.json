@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://poppler.freedesktop.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "poppler-data",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "poppler-data"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.4.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5d1a6f9d4a0e2e980ffa8ee1648de54aaaafff43901e28c6e8305ace36be23aa"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "11f0f67b8cf05e6072d4f06956f0a7d3975308d5366b1a6686471c7ed0efa9c0"
+        }
+      ],
+      "purl": "pkg:rpm/poppler-data@0.4.11-1",
+      "type": "library",
+      "version": "0.4.11-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2cec05cd1bb03af98a8b06a1e22f6e6e1a65b1e2f3816cb3069bb0874825f08c"
+        }
+      ],
+      "name": "poppler-data-0.4.11.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://poppler.freedesktop.org/poppler-data-0.4.11.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "poppler-data-0.4.11.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://poppler.freedesktop.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "poppler-data",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "poppler-data"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.4.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5d1a6f9d4a0e2e980ffa8ee1648de54aaaafff43901e28c6e8305ace36be23aa"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "11f0f67b8cf05e6072d4f06956f0a7d3975308d5366b1a6686471c7ed0efa9c0"
+        }
+      ],
+      "purl": "pkg:rpm/poppler-data@0.4.11-1",
+      "type": "library",
+      "version": "0.4.11-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

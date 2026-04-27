@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:poppler-data:poppler-data:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "git",
+      "make",
+      "pkgconfig"
+    ],
+    "Requires": [
+      "poppler-data = 0.4.11-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/poppler-data@0.4.11-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "11f0f67b8cf05e6072d4f06956f0a7d3975308d5366b1a6686471c7ed0efa9c0",
+  "metadata_format": 2,
+  "package_dir": "poppler-data",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/poppler-data.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "poppler-data-0.4.11.tar.gz",
+        "gost12": "d8c53ec9204ab3ddeb5afceb4909a308b3642f6c18f47afadff59b740068edda",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "poppler-data-0.4.11.tar.gz",
+        "remote_url": "https://poppler.freedesktop.org/poppler-data-0.4.11.tar.gz",
+        "sha256": "2cec05cd1bb03af98a8b06a1e22f6e6e1a65b1e2f3816cb3069bb0874825f08c",
+        "size": 4497282,
+        "token": "https://poppler.freedesktop.org/poppler-data-0.4.11.tar.gz",
+        "wanted": "poppler-data-0.4.11.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.4.11-1",
+    "gost12": "b8cb8aea4695faaf794ee6c8d4d7b0bcd3fb952786aba959e1688fa33aa85203",
+    "license": "(GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause",
+    "name_tag": "poppler-data",
+    "preprocessed_sha256": "7919640ed4ee76ba20e1730c41f79863eaf96eba0fbbb0af2af207bac4ff5ff9",
+    "release": "1",
+    "sha256": "5d1a6f9d4a0e2e980ffa8ee1648de54aaaafff43901e28c6e8305ace36be23aa",
+    "summary": "Encoding files for use with poppler",
+    "url": "https://poppler.freedesktop.org/",
+    "version": "0.4.11"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "poppler.freedesktop.org"
+    ]
+  }
+}

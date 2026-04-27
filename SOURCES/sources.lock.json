@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "poppler-data-0.4.11.tar.gz",
+      "gost12": "d8c53ec9204ab3ddeb5afceb4909a308b3642f6c18f47afadff59b740068edda",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "poppler-data-0.4.11.tar.gz",
+      "remote_url": "https://poppler.freedesktop.org/poppler-data-0.4.11.tar.gz",
+      "sha256": "2cec05cd1bb03af98a8b06a1e22f6e6e1a65b1e2f3816cb3069bb0874825f08c",
+      "size": 4497282,
+      "token": "https://poppler.freedesktop.org/poppler-data-0.4.11.tar.gz",
+      "wanted": "poppler-data-0.4.11.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "poppler-data",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.4.11-1",
+    "name": "poppler-data",
+    "release": "1",
+    "version": "0.4.11"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "poppler-data.spec",
+    "gost12": "b8cb8aea4695faaf794ee6c8d4d7b0bcd3fb952786aba959e1688fa33aa85203",
+    "preprocessed_sha256": "7919640ed4ee76ba20e1730c41f79863eaf96eba0fbbb0af2af207bac4ff5ff9",
+    "sha256": "5d1a6f9d4a0e2e980ffa8ee1648de54aaaafff43901e28c6e8305ace36be23aa"
+  }
+}

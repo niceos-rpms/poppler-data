@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "poppler-data",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.4.11-1",
+        "old": "0.4.11-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "poppler-data",
+        "old": "poppler-data"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.4.11",
+        "old": "0.4.11"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "poppler-data-0.4.11.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "5d1a6f9d4a0e2e980ffa8ee1648de54aaaafff43901e28c6e8305ace36be23aa",
+      "exists_in_core": true,
+      "new_sha256": "5d1a6f9d4a0e2e980ffa8ee1648de54aaaafff43901e28c6e8305ace36be23aa",
+      "old_lock_sha256": "5d1a6f9d4a0e2e980ffa8ee1648de54aaaafff43901e28c6e8305ace36be23aa"
+    },
+    "spec_file": "poppler-data.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "poppler-data",
+  "run_id": "20260427T175349Z"
+}
